@@ -2,8 +2,8 @@ import s from './dialog.module.css'
 import { useEffect, useId, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { Portal } from '../portal/portal'
 import { cx } from './cx'
-import { useEscape } from './esc'
-import { useFocusTrap, useScrollLock } from './overlay-hooks'
+import { useEscape } from '@hor4z/tools/overlay/react'
+import { useFocusTrap, useScrollLock } from '@hor4z/tools/overlay/react'
 
 /** El esqueleto que comparten `Modal`, `Sheet` y `ConfirmDialog`: portal, velo, panel enfocado y atrapado, Escape y bloqueo de scroll. Cada pieza pone su panel y sus partes. */
 export function Dialog({ open, onClose, role = 'dialog', label, centered, blurred, panelClass, panelStyle, children }: {

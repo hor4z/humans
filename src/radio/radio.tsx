@@ -3,7 +3,7 @@ import type { ReactNode, Ref } from 'react'
 import { cx } from '../lib/cx'
 import { useFieldGroup } from '../lib/field-ctx'
 import { InlineLabel } from '../lib/inline-label'
-import { useRovingRadio } from '../lib/roving'
+import { useRovingRadio } from '@hor4z/tools/a11y/react'
 
 function Root({
   checked, onCheckedChange, label, disabled, id, tabIndex, ref, size = 'md', children,

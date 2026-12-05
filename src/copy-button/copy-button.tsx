@@ -1,8 +1,8 @@
 import s from './copy-button.module.css'
 import { IconButton } from '../icon-button/icon-button'
 import { cx } from '../lib/cx'
-import { useAnnounce } from '../lib/use-announce'
-import { useClipboard } from '../lib/use-clipboard'
+import { announce } from '@hor4z/tools/a11y'
+import { useClipboard } from '@hor4z/tools/react'
 
 /** Copiar un texto al portapapeles, con el tilde que avisa que salió bien. El aviso también se anuncia: el cambio de glifo no lo ve quien escucha la pantalla. */
 export function CopyButton({ value, label = 'Copiar', copiedLabel = 'Copiado', size = 'md', className }: {
@@ -17,7 +17,6 @@ export function CopyButton({ value, label = 'Copiar', copiedLabel = 'Copiado', s
   className?: string
 }) {
   const { copied, copy } = useClipboard()
-  const announce = useAnnounce()
   return (
     <IconButton
       icon={copied ? 'check' : 'content_copy'}

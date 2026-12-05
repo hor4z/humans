@@ -4,7 +4,7 @@ import { Collapsible } from '../../lib/collapsible'
 import { CriterionCard, namesFor, type Criterion } from '../criterion-card/criterion-card'
 import { Progress } from '../../../progress/progress'
 import { cx } from '../../../lib/cx'
-import { counted } from '../../../lib/number'
+import { counted } from '@hor4z/tools/format'
 import { useDisclosure } from '../../../lib/use-disclosure'
 import { takePart } from '../../../lib/parts'
 

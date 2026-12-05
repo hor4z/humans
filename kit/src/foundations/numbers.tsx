@@ -1,6 +1,6 @@
 import cls from './numbers.module.css'
 import { Table } from '@humans/ui/table'
-import { bytes, count, decimals, delta, share, span, withUnit } from '@humans/ui/lib/number'
+import { bytes, count, decimals, delta, share, span, withUnit } from '@hor4z/tools/format'
 import { A11y, Note, Page, Panel, Rich, Section, Stack, Specimen } from '../kit'
 
 const which = [

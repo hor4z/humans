@@ -1,7 +1,7 @@
 import s from './tabs.module.css'
 import { createContext, useContext, useId, useState, type ComponentPropsWithoutRef } from 'react'
 import { cx } from '../lib/cx'
-import { useRovingFocus } from '../lib/roving'
+import { useRovingFocus } from '@hor4z/tools/a11y/react'
 
 type TabsCtx = { value: string; setValue: (v: string) => void; name: string }
 

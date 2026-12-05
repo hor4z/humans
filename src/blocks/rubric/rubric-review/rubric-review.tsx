@@ -10,7 +10,7 @@ import { Textarea } from '../../../textarea/textarea'
 import { Tooltip } from '../../../tooltip/tooltip'
 import { cx } from '../../../lib/cx'
 import { labelFill, labelSoft } from '../../../lib/colors'
-import { counted } from '../../../lib/number'
+import { counted } from '@hor4z/tools/format'
 import { takePart } from '../../../lib/parts'
 
 export type { Criterion }

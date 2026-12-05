@@ -1,8 +1,8 @@
 import s from './tooltip.module.css'
 import { cloneElement, isValidElement, useEffect, useId, useRef, useState, type ReactElement, type ReactNode } from 'react'
-import { useAnchor } from '../lib/anchor'
-import { useDismiss } from '../lib/dismiss'
-import { useEscape } from '../lib/esc'
+import { useAnchor } from '@hor4z/tools/overlay/react'
+import { useDismiss } from '@hor4z/tools/overlay/react'
+import { useEscape } from '@hor4z/tools/overlay/react'
 import { Portal } from '../portal/portal'
 
 let lastClosedAt = 0

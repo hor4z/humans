@@ -2,13 +2,13 @@ import s from './criterion-card.module.css'
 import { useId, type ReactNode } from 'react'
 import { Collapsible } from '../../lib/collapsible'
 import { Card } from '../../../card/card'
-import { useRovingRadio } from '../../../lib/roving'
+import { useRovingRadio } from '@hor4z/tools/a11y/react'
 import { Icon } from '../../../icon/icon'
 import { IconButton } from '../../../icon-button/icon-button'
 import { Tooltip } from '../../../tooltip/tooltip'
 import { cx } from '../../../lib/cx'
 import { labelSoft, type LabelColor } from '../../../lib/colors'
-import { share } from '../../../lib/number'
+import { share } from '@hor4z/tools/format'
 
 /** Los cuatro escalones, del más flojo al más completo. Son los que usa el sistema educativo y no una escala propia: quien corrige ya los tiene en la cabeza y quien entregó los escuchó toda su escolaridad. Van en este orden y no al revés, porque el renglón de más abajo es hacia dónde ir. */
 export const levelNames = ['Inicial', 'En proceso', 'Bueno', 'Excelente'] as const

@@ -3,7 +3,7 @@ import cls from './pagination.module.css'
 import type { ComponentPropsWithoutRef, ReactNode } from 'react'
 import { Button } from '../button/button'
 import { cx } from '../lib/cx'
-import { plural } from '../lib/number'
+import { plural } from '@hor4z/tools/format'
 
 function Root({ className, 'aria-label': label = 'Paginación', ...props }: ComponentPropsWithoutRef<'nav'>) {
   return (

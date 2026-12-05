@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
-import { clock, day, dayAndTime, duration, timeAgo, zoneLabel } from '@humans/ui/lib/time'
-import { bytes, count, counted, decimals, delta, plural, share, span, withUnit } from '@humans/ui/lib/number'
+import { clock, day, dayAndTime, duration, timeAgo, zoneLabel } from '@hor4z/tools/format'
+import { bytes, count, counted, decimals, delta, plural, share, span, withUnit } from '@hor4z/tools/format'
 import { colorForName } from '@humans/ui/lib/colors'
 import { Table } from '@humans/ui/table'
 import { A11y, Example, Mono, Page, Practices, Rich, Section } from '../kit'
@@ -38,7 +38,7 @@ export function UtilidadesStory() {
     <Page
       title="Utilidades"
       kind="Fundamentos"
-      imports="import { timeAgo } from '@humans/ui/lib/time'"
+      imports="import { timeAgo } from '@hor4z/tools/format'"
       lead="Funciones y hooks compartidos para dar formato a los datos y resolver comportamientos frecuentes."
     >
       <Section title="Tablas en memoria" note="`useTable` combina búsqueda, filtros, orden y paginación. El ejemplo completo está en [Table](#table).">
@@ -99,7 +99,7 @@ export function UtilidadesStory() {
       >
         <TableFixture label="Los hooks">
           <RowFixture call="useDisclosure()" out="`{ open, onOpen, onClose, onToggle }`" />
-          <RowFixture call="useAnnounce()" out="`announce(texto, 'polite' | 'assertive')`" />
+          <RowFixture call="announce(texto, { politeness })" out="Lo lee el lector de pantalla: `polite` espera, `assertive` interrumpe" />
           <RowFixture call="useTheme()" out="`{ theme, resolved, setTheme, toggle }`" />
           <RowFixture call="useMediaQuery(query)" out="`true` o `false`, y se entera al cambiar" />
           <RowFixture call="useReducedMotion()" out="`true` si alguien pidió menos movimiento" />
@@ -110,8 +110,8 @@ export function UtilidadesStory() {
       </Section>
 
       <Section title="Cómo se escribe">
-        <Example code={`import { timeAgo } from '@humans/ui/lib/time'
-import { counted } from '@humans/ui/lib/number'
+        <Example code={`import { timeAgo } from '@hor4z/tools/format'
+import { counted } from '@hor4z/tools/format'
 import { useDisclosure } from '@humans/ui/lib/use-disclosure'
 
 <p>{counted(entregas.length, ['entrega', 'entregas'])} · {timeAgo(ultima)}</p>
@@ -129,7 +129,7 @@ const { open, onOpen, onClose } = useDisclosure()`} />
 
       <A11y>
         <A11y.Item>{'Una fecha escrita para una máquina viaja aparte con `machineTime`, adentro de un `<time dateTime>`: ahí va el instante en UTC, que no depende de quién mire.'}</A11y.Item>
-        <A11y.Item>`useAnnounce` escribe en una sola región viva para todo el documento: dos regiones compitiendo se pisan y el lector anuncia una sola.</A11y.Item>
+        <A11y.Item>`announce` (de `@hor4z/tools/a11y`) escribe en una sola región viva por cortesía para todo el documento: dos regiones compitiendo se pisan y el lector anuncia una sola.</A11y.Item>
         <A11y.Item>`useReducedMotion` es para darle otra salida a lo que informa por moverse, no para congelarlo.</A11y.Item>
       </A11y>
     </Page>

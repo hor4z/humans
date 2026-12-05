@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Field } from '@humans/ui/field'
-import { useDebounce } from '@humans/ui/lib/use-debounce'
+import { useDebounce } from '@hor4z/tools/react'
 import { Search } from '@humans/ui/search'
 import { A11y, Anatomy, Demo, Hero, Page, Panel, Practices, Props, Section, Stack, Variant } from '../kit'
 
