@@ -99,7 +99,7 @@ export function UtilidadesStory() {
       >
         <TableFixture label="Los hooks">
           <RowFixture call="useDisclosure()" out="`{ open, onOpen, onClose, onToggle }`" />
-          <RowFixture call="useAnnounce()" out="`announce(texto, 'polite' | 'assertive')`" />
+          <RowFixture call="announce(texto, { politeness })" out="Lo lee el lector de pantalla: `polite` espera, `assertive` interrumpe" />
           <RowFixture call="useTheme()" out="`{ theme, resolved, setTheme, toggle }`" />
           <RowFixture call="useMediaQuery(query)" out="`true` o `false`, y se entera al cambiar" />
           <RowFixture call="useReducedMotion()" out="`true` si alguien pidió menos movimiento" />
@@ -129,7 +129,7 @@ const { open, onOpen, onClose } = useDisclosure()`} />
 
       <A11y>
         <A11y.Item>{'Una fecha escrita para una máquina viaja aparte con `machineTime`, adentro de un `<time dateTime>`: ahí va el instante en UTC, que no depende de quién mire.'}</A11y.Item>
-        <A11y.Item>`useAnnounce` escribe en una sola región viva para todo el documento: dos regiones compitiendo se pisan y el lector anuncia una sola.</A11y.Item>
+        <A11y.Item>`announce` (de `@hor4z/tools/a11y`) escribe en una sola región viva por cortesía para todo el documento: dos regiones compitiendo se pisan y el lector anuncia una sola.</A11y.Item>
         <A11y.Item>`useReducedMotion` es para darle otra salida a lo que informa por moverse, no para congelarlo.</A11y.Item>
       </A11y>
     </Page>
