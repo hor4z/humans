@@ -27,7 +27,7 @@ describe('Modal', () => {
   })
 
   it('Tab y Shift+Tab desde el contenedor mantienen el foco adentro', async () => {
-    const visible = vi.spyOn(HTMLElement.prototype, 'offsetParent', 'get').mockReturnValue(document.body)
+    const visible = vi.spyOn(Element.prototype, 'getClientRects').mockReturnValue([{}] as unknown as DOMRectList)
     try {
       render(<SettingsDialog />)
       const panel = screen.getByRole('dialog')

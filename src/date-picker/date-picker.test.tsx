@@ -114,7 +114,7 @@ describe('DatePicker', () => {
 
   it('scrollear la página cierra el mes, que quedaba flotando lejos del campo', async () => {
     await open()
-    window.dispatchEvent(new Event('scroll'))
+    document.dispatchEvent(new Event('scroll', { bubbles: true }))
     await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument())
   })
 

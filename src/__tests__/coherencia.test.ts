@@ -43,7 +43,7 @@ describe('coherencia del sistema', () => {
   it('un panel anclado a un disparador usa la receta de cierre', () => {
     const anchored = sources.filter(f =>
       /getBoundingClientRect\(\)/.test(f.text) && /<Portal[\s>]/.test(f.text))
-    const withoutRecipe = anchored.filter(f => !/from '\.\.\/lib\/dismiss'/.test(f.text)).map(f => f.name)
+    const withoutRecipe = anchored.filter(f => !/\buseDismiss\b/.test(f.text)).map(f => f.name)
     expect(anchored.length, 'no se encontró ningún panel anclado: el guardián dejó de mirar').toBeGreaterThan(0)
     expect(
       withoutRecipe,
@@ -63,7 +63,6 @@ describe('coherencia del sistema', () => {
     const relative = /\bhace \d+ ?(min\b|h\b|hs\b|d\b|mins\b)/
     const offenders: string[] = []
     for (const f of sources) {
-      if (f.name.startsWith('lib/time')) continue
       const text = f.text.replace(/^import .*$/gm, '')
       if (clock.test(text)) offenders.push(`${f.name}: un reloj escrito a mano`)
       if (relative.test(text)) offenders.push(`${f.name}: un relativo con la unidad abreviada`)

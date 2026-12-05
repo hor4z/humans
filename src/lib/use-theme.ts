@@ -1,6 +1,6 @@
 import { useCallback, useEffect } from 'react'
-import { useLocalStorage } from './use-local-storage'
-import { useMediaQuery } from './use-media-query'
+import { useLocalStorage } from '@hor4z/tools/storage/react'
+import { useMediaQuery } from '@hor4z/tools/react'
 
 export type Theme = 'light' | 'dark' | 'system'
 

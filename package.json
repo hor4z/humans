@@ -94,5 +94,8 @@
     "typescript": "^5.7.3",
     "vite": "^7.0.6",
     "vitest": "^5.0.0"
+  },
+  "dependencies": {
+    "@hor4z/tools": "0.11.0"
   }
 }

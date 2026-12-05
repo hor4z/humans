@@ -1,8 +1,8 @@
 import s from './popover.module.css'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import { useAnchor } from '../lib/anchor'
-import { useDismiss } from '../lib/dismiss'
-import { useEscape } from '../lib/esc'
+import { useAnchor } from '@hor4z/tools/overlay/react'
+import { useDismiss } from '@hor4z/tools/overlay/react'
+import { useEscape } from '@hor4z/tools/overlay/react'
 import { Portal } from '../portal/portal'
 
 /** Un panel anclado a su disparador. */

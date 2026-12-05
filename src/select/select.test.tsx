@@ -84,7 +84,7 @@ describe('Select', () => {
     render(<Select value="Uno" onValueChange={() => {}} options={['Uno', 'Dos', 'Tres']} />)
     await userEvent.click(screen.getByRole('button', { name: /Uno/ }))
     expect(screen.getByRole('listbox')).toBeInTheDocument()
-    await act(async () => { window.dispatchEvent(new Event('scroll')) })
+    await act(async () => { document.dispatchEvent(new Event('scroll', { bubbles: true })) })
     expect(screen.queryByRole('listbox')).not.toBeInTheDocument()
   })
 

@@ -3,7 +3,7 @@ import { useId, type ReactNode } from 'react'
 import { Icon } from '../../../icon/icon'
 import { TextField } from '../../../text-field/text-field'
 import { cx } from '../../../lib/cx'
-import { amount, parseNumber } from '../../../lib/number'
+import { amount, parseNumber } from '@hor4z/tools/format'
 import { takePart } from '../../../lib/parts'
 
 /** Qué hay que calcular. */

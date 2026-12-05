@@ -5,7 +5,7 @@ import { ConfirmDialog } from '@humans/ui/confirm-dialog'
 import { Rubric, type Criterion } from '@humans/ui/blocks/rubric/rubric'
 import { useToast } from '@humans/ui/toast'
 import { labelColors } from '@humans/ui/lib/colors'
-import { counted } from '@humans/ui/lib/number'
+import { counted } from '@hor4z/tools/format'
 
 /** Quién mira la rúbrica: uno la define, el otro se prepara con ella. */
 export type RubricMode = 'teacher' | 'student'

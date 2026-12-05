@@ -3,7 +3,7 @@ import { useLayoutEffect, type FocusEvent, type ReactNode } from 'react'
 import { IconButton } from '../../../icon-button/icon-button'
 import type { IconName } from '../../../icon/icon'
 import { cx } from '../../../lib/cx'
-import { useRovingFocus } from '../../../lib/roving'
+import { useRovingFocus } from '@hor4z/tools/a11y/react'
 import { ToggleButton } from '../../../toggle-button/toggle-button'
 
 function Root({ label, children, className }: {

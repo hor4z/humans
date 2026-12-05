@@ -2,7 +2,7 @@ import s from './segmented.module.css'
 import { Icon, type IconName } from '../icon/icon'
 import { useFieldGroup } from '../lib/field-ctx'
 import { cx } from '../lib/cx'
-import { useRovingRadio } from '../lib/roving'
+import { useRovingRadio } from '@hor4z/tools/a11y/react'
 import { Tooltip } from '../tooltip/tooltip'
 
 type SegmentedOption<T extends string> = {

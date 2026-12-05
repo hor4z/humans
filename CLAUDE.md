@@ -153,7 +153,7 @@ suelto.
 ## Overlays
 
 Viven en `portal/`, `popover/`, `tooltip/`, `dropdown/`, `modal/`, `sheet/` y `confirm-dialog/`, con
-`lib/overlay-hooks`, `lib/esc` y `lib/dismiss` para lo compartido.
+`useFocusTrap`, `useScrollLock`, `useEscape` y `useDismiss` de `@hor4z/tools/overlay/react` para lo compartido.
 
 - **El `Portal` crea su host durante el render**, no en un effect: si no, el primer render devuelve
   `null` y quien mide o enfoca el contenido no lo encuentra.
@@ -193,7 +193,7 @@ sostienen. Si una decisión no está en ninguna vista, todavía no se tomó.
 | hover, foco, vacío, cargando, error | Fundamentos › Estados | |
 | contraste, teclado, lectores, táctil | Fundamentos › Accesibilidad | `__tests__/contraste.test.ts` |
 | el set de iconos | Fundamentos › Iconos | `scripts/icons.mjs` |
-| fechas, números, medios, texto | Fecha y hora · Números · Medios · Cómo se escribe | `lib/time` · `lib/number` |
+| fechas, números, medios, texto | Fecha y hora · Números · Medios · Cómo se escribe | `@hor4z/tools/format` |
 
 Una vista de Fundamentos existe si hay un token, una pieza o un test que la sostenga; si no, es
 prosa, y la prosa se despega en silencio.

@@ -3,9 +3,9 @@ import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type 
 import { useField } from '../lib/field-ctx'
 import { Icon } from '../icon/icon'
 import { cx, fold } from '../lib/cx'
-import { useEscape } from '../lib/esc'
+import { useEscape } from '@hor4z/tools/overlay/react'
 import { Portal } from '../portal/portal'
-import { useDismiss } from '../lib/dismiss'
+import { useDismiss } from '@hor4z/tools/overlay/react'
 import { Spinner } from '../spinner/spinner'
 import { fieldSizes } from '../lib/control'
 

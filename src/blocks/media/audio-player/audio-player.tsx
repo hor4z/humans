@@ -6,7 +6,7 @@ import { Spinner } from '../../../spinner/spinner'
 import { control } from '../../../lib/control'
 import { cx } from '../../../lib/cx'
 import { takePart } from '../../../lib/parts'
-import { duration } from '../../../lib/time'
+import { duration } from '@hor4z/tools/format'
 
 type Status = 'loading' | 'ready' | 'error'
 

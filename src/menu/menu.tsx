@@ -1,7 +1,7 @@
 import cls from './menu.module.css'
 import type { ReactNode } from 'react'
 import { cx } from '../lib/cx'
-import { useRovingFocus } from '../lib/roving'
+import { useRovingFocus } from '@hor4z/tools/a11y/react'
 import { takePart } from '../lib/parts'
 import { Kbd } from '../kbd/kbd'
 import { Icon, type IconName } from '../icon/icon'

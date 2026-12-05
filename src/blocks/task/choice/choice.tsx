@@ -4,7 +4,7 @@ import { Checkbox } from '../../../checkbox/checkbox'
 import { Icon } from '../../../icon/icon'
 import { Radio } from '../../../radio/radio'
 import { cx } from '../../../lib/cx'
-import { useRovingRadio } from '../../../lib/roving'
+import { useRovingRadio } from '@hor4z/tools/a11y/react'
 import { takePart } from '../../../lib/parts'
 
 /** Una de las opciones que se ofrecen. */
